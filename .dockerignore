@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+data/attendance.db
+data/logs/*.csv
+models/*.bz2
+.venv/
+venv/
+*.egg-info/
+dist/
+build/

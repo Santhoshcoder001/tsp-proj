@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  attendance-app:
+    build: .
+    container_name: biometric-attendance
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data        # Persist database and face images
+      - ./models:/app/models    # Persist downloaded models
+    environment:
+      - JWT_SECRET=${JWT_SECRET:-change-me-in-production}
+      - LOG_LEVEL=INFO
+    restart: unless-stopped
